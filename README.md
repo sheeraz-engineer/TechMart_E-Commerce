@@ -5,6 +5,9 @@ This project is part of the **Web Developer Internship – Task 22** and demonst
 
 ---
 
+## 🌐 Live Demo
+[View Live Site](https://sheeraz-engineer.github.io/TechMart_E-Commerce/)
+
 ## 🔥 Features
 
 - ✅ **Sticky Header** with navigation links (Home, Categories, Cart, Contact)
@@ -32,15 +35,14 @@ This project is part of the **Web Developer Internship – Task 22** and demonst
 ## 🛠️ Tech Stack
 
 - HTML5
-- CSS3 (Flexbox, Grid, Media Queries)
-- JavaScript (Vanilla)
-
+- CSS
+- JavaScript
 ---
 
 ## 📁 File Structure
 
 ```
-TechMart/
+TechMart_E-Commerce/
 ├── index.html
 ├── style.css
 ├── script.js
@@ -52,10 +54,6 @@ TechMart/
 
 ---
 
-## 📸 Screenshots
-
-> Add screenshots here (if needed).
-
 ---
 
 ## 🚀 Getting Started
@@ -66,11 +64,24 @@ TechMart/
 
 ---
 
-## 📧 Contact
+## 📌 License
 
-For questions or feedback, reach out via the contact form on the page.
+This project is open-source and available under the [MIT License](LICENSE).
 
 ---
+
+## 👨‍💻 Author
+**Sheeraz Ahmed**  
+Frontend Web Developer  
+📫 [LinkedIn](https://www.linkedin.com/in/sheeraz-ahmed-28317436b/) | [GitHub](https://github.com/sheeraz-engineer)
+
+
+
+
+---
+
+⭐️ Don't forget to star this repo if you found it helpful!
+
 
 ## © 2025 TechMart
 
