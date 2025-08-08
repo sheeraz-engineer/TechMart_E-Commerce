@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechMart</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header id="header">
+    <div class="container nav-container">
+      <h1>TechMart</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#"><i class="fas fa-shopping-cart"></i> <span id="cart-count">0</span></a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="toggle-theme">🌗</button>
+      </nav>
+    </div>
+  </header>
+
+  <section id="hero" class="hero">
+    <div class="container">
+      <h2>Smart Shopping Starts Here</h2>
+      <p>Browse products across categories with ease.</p>
+      <a href="#categories" class="btn">Browse Now</a>
+    </div>
+  </section>
+
+  <section id="categories" class="categories">
+    <div class="container">
+      <h2>Shop by Category</h2>
+      <div class="category-grid">
+        <div class="category-card">
+          <i class="fas fa-laptop"></i>
+          <h3>Laptops</h3>
+          <a href="#products" class="btn">Explore</a>
+        </div>
+        <div class="category-card">
+          <i class="fas fa-mobile-alt"></i>
+          <h3>Smartphones</h3>
+          <a href="#products" class="btn">Explore</a>
+        </div>
+        <div class="category-card">
+          <i class="fas fa-headphones"></i>
+          <h3>Accessories</h3>
+          <a href="#products" class="btn">Explore</a>
+        </div>
+        <div class="category-card">
+          <i class="fas fa-home"></i>
+          <h3>Smart Home</h3>
+          <a href="#products" class="btn">Explore</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" class="products">
+    <div class="container">
+      <h2>Featured Products</h2>
+      <div class="product-grid">
+<div class="product-card">
+        <img src="images/placeholder1.jpg" alt="Product 1">
+        <h3>Product 1</h3>
+        <p>$ 50</p>
+        <button class="btn add-to-cart">Add to Cart</button>
+      </div>
+<div class="product-card">
+        <img src="images/placeholder2.jpg" alt="Product 2">
+        <h3>Product 2</h3>
+        <p>$ 100</p>
+        <button class="btn add-to-cart">Add to Cart</button>
+      </div>
+<div class="product-card">
+        <img src="images/placeholder3.jpg" alt="Product 3">
+        <h3>Product 3</h3>
+        <p>$ 150</p>
+        <button class="btn add-to-cart">Add to Cart</button>
+      </div>
+<div class="product-card">
+        <img src="images/placeholder4.jpg" alt="Product 4">
+        <h3>Product 4</h3>
+        <p>$ 200</p>
+        <button class="btn add-to-cart">Add to Cart</button>
+      </div>
+<div class="product-card">
+        <img src="images/placeholder5.jpg" alt="Product 5">
+        <h3>Product 5</h3>
+        <p>$ 250</p>
+        <button class="btn add-to-cart">Add to Cart</button>
+      </div>
+<div class="product-card">
+        <img src="images/placeholder6.jpg" alt="Product 6">
+        <h3>Product 6</h3>
+        <p>$ 300</p>
+        <button class="btn add-to-cart">Add to Cart</button>
+      </div>
+<div class="product-card">
+        <img src="images/placeholder7.jpg" alt="Product 7">
+        <h3>Product 7</h3>
+        <p>$ 350</p>
+        <button class="btn add-to-cart">Add to Cart</button>
+      </div>
+<div class="product-card">
+        <img src="images/placeholder8.jpg" alt="Product 8">
+        <h3>Product 8</h3>
+        <p>$ 400</p>
+        <button class="btn add-to-cart">Add to Cart</button>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <form id="contact-form">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Submit</button>
+        <p id="form-message"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-content">
+      <div class="socials">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <p>&copy; 2025 TechMart. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="scrollToTopBtn" title="Go to top">&#8679;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
